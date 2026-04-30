@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "target": "ESNext",                                  // גרסת ה-JS שתיווצר
+    "module": "NodeNext",                                // תאימות ל-Node.js מודרני
+    "moduleResolution": "NodeNext",
+    "rootDir": "./src",                                  // איפה נמצא קוד המקור
+    "outDir": "./dist",                                  // לאן ילך הקוד המקומפל
+    "esModuleInterop": true,                             // מאפשר ייבוא ספריות כמו express
+    "forceConsistentCasingInFileNames": true,            // חובה: מוודא שאין טעויות באותיות גדולות/קטנות בשמות קבצים
+    "strict": true,                                      // בדיקת סוגים מחמירה
+    "skipLibCheck": true                                 // חוסך זמן ומונע שגיאות של ספריות חיצוניות
+  },
+  "include": ["src/**/*"],                               // אילו קבצים לכלול
+  "exclude": ["node_modules"]                            // ממה להתעלם
+}

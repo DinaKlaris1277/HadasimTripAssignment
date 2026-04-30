@@ -1,0 +1,123 @@
+*, *::before, *::after { box-sizing: border-box; }
+
+body, html {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Arial, sans-serif;
+  direction: rtl;
+  background: #f4f4f4;
+  color: #333;
+}
+
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 24px 16px;
+  min-height: 100vh;
+}
+
+.top-bar {
+  position: absolute;
+  top: 14px;
+  right: 14px;
+}
+
+.main-layout {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 24px;
+}
+
+input {
+  display: block;
+  width: 100%;
+  padding: 8px 10px;
+  margin-bottom: 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  outline: none;
+}
+input:focus { border-color: #555; }
+
+button {
+  cursor: pointer;
+  padding: 8px 16px;
+  background: #333;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 13px;
+}
+button:hover { background: #555; }
+
+button.secondary {
+  background: #fff;
+  color: #444;
+  border: 1px solid #ccc;
+}
+button.secondary:hover { background: #eee; }
+
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+thead tr { background: #333; color: #fff; }
+th { padding: 10px 14px; text-align: right; font-weight: 600; }
+td { padding: 10px 14px; border-bottom: 1px solid #e1e4e8; }
+tbody tr:nth-child(even) { background: #f8f9fa; }
+
+.alert {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 12px;
+  margin-bottom: 6px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.alert.danger {
+  background: #ffebee;
+  border: 1px solid #d32f2f;
+  color: #d32f2f;
+}
+
+.alert button {
+  background: none;
+  border: none;
+  color: inherit;
+  font-size: 16px;
+  padding: 0 4px;
+}
+
+.map-container {
+  height: 400px;
+  width: 100%;
+  border-radius: 8px;
+  overflow: hidden;
+  position: relative;
+  margin-top: 16px;
+}
+
+.map-status {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 1000;
+  color: #fff;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: bold;
+}
+.map-status.connected    { background: #4caf50; }
+.map-status.disconnected { background: #ff9800; }
